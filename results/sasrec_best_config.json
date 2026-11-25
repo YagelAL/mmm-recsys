@@ -1,0 +1,28 @@
+{
+  "hyperparameters": {
+    "hidden": 64,
+    "layers": 2,
+    "heads": 1,
+    "dropout": 0.19089427449315108,
+    "lr": 0.003951443110495815,
+    "weight_decay": 4.476279965514322e-06,
+    "max_len": 50,
+    "batch_size": 256
+  },
+  "best_trial": 18,
+  "val_ndcg@10": 0.01989555218373273,
+  "best_epoch": 5,
+  "final_epochs": 5,
+  "best_trial_hit_wall_cap": false,
+  "trials_hit_wall_cap": [],
+  "n_trials": 30,
+  "n_stale_running_trials": 0,
+  "resumed": false,
+  "resume_log": [],
+  "tuning_seed": 0,
+  "epoch_cap": 100,
+  "patience": 5,
+  "wall_cap_s": 1200,
+  "protocol": "tune (fit train, eval val)",
+  "note": "full users"
+}

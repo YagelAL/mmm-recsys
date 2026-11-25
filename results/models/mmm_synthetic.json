@@ -1,0 +1,10 @@
+{
+  "sampler": "pymc NUTS (default)",
+  "priors": "B",
+  "chains": 4,
+  "tune": 1500,
+  "draws": 1000,
+  "target_accept": 0.9,
+  "random_seed": 42,
+  "wall_time_seconds": 9.4
+}

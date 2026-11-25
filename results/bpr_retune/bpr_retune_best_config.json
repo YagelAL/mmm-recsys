@@ -1,0 +1,53 @@
+{
+  "hyperparameters": {
+    "dim": 64,
+    "lr": 0.003412991695226886,
+    "reg": 0.0503948959867121,
+    "n_neg": 2,
+    "max_epochs": 260
+  },
+  "best_trial": 1,
+  "val_ndcg@10": 0.013885416943669314,
+  "best_epoch": 26,
+  "final_epochs": 26,
+  "final_epochs_rule": "best val epoch of the best trial (as run_all.py / tune.py: hp['epochs'] = best_epoch, no floor); final window trains exactly that many epochs, no validation",
+  "best_trial_hit_cap": false,
+  "best_trial_hit_max_epochs": false,
+  "trials_hit_cap": [],
+  "trials_hit_max_epochs": [],
+  "n_trials": 30,
+  "n_stale_running_trials": 0,
+  "resumed": false,
+  "resume_log": [],
+  "tuning_seed": 0,
+  "wall_cap_s": 1200,
+  "search_space": {
+    "dim": [
+      32,
+      64,
+      128
+    ],
+    "lr": {
+      "low": 0.0001,
+      "high": 0.05,
+      "log": true
+    },
+    "reg": {
+      "low": 1e-05,
+      "high": 0.1,
+      "log": true
+    },
+    "n_neg": [
+      1,
+      2,
+      4
+    ],
+    "max_epochs": {
+      "low": 20,
+      "high": 300,
+      "step": 20
+    }
+  },
+  "protocol": "tune (fit train, eval val); selection on validation only",
+  "note": "full users"
+}

@@ -1,0 +1,40 @@
+# environment and caches
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+
+# data (re-downloadable or regenerable, see README: Reproduce)
+data/raw/
+data/processed/
+
+# working files
+backups/
+logs/
+tmp/
+*.tmp
+
+# large model files (posteriors 58-103 MB each; regenerable by the fit scripts)
+results/models/*.nc
+results/models/recsys/per_user/
+# embeddings (.npy, 18 MB) are rebuildable: src/recsys/run_all.py writes them (run it before the dashboard)
+results/models/recsys/*.npy
+# bpr_top10_test_final.parquet (0.5 MB, under 10 MB) stays tracked: the dashboard reads it
+
+# local working notes (not published)
+PROTOCOL.md
+AGENTS.md
+reports/
+backups/
+logs/
+Marketing Optimization (MMM + RecSys) - Agent Plan.md
+.pytest_cache/
+.streamlit/secrets.toml
+
+WALKTHROUGH.md
+results/CV_FACTS.md
+
+# extension: raw cluster copies and optuna sqlite
+cluster_out/
+*.db

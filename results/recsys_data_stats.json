@@ -1,0 +1,79 @@
+{
+  "source": "McAuley Lab Amazon Reviews 2023, Industrial_and_Scientific 5core rating_only, https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023",
+  "license": "Copyright McAuley Lab, no explicit licence stated, research use",
+  "limitations": "Raw data is a 5-core taken over the full period by the dataset authors, so user/item inclusion used future information (survivor bias); the split is time-based (no future interactions in training). About 12% of items first appear after the val cut. Test/val keep only warm users and items, so reported metrics apply to warm events only.",
+  "raw_rows": 412947,
+  "rows_after_dedupe": 412947,
+  "duplicates_removed": 0,
+  "val_cut": "2022-04-20 19:56:22",
+  "test_cut": "2022-11-25 22:18:44",
+  "val_cut_ms": 1650484582843,
+  "test_cut_ms": 1669414724074,
+  "time_range": [
+    "2001-07-04 12:28:27",
+    "2023-08-25 20:20:01"
+  ],
+  "k_core_train": 2,
+  "train_rows_before_kcore": 330357,
+  "train_rows_after_kcore": 328695,
+  "train": {
+    "users": 46395,
+    "items": 22430,
+    "interactions": 328695
+  },
+  "train_sparsity": 0.9996841414443239,
+  "val": {
+    "interactions_before": 41295,
+    "interactions_kept": 18546,
+    "dropped_cold_item_interactions": 16341,
+    "dropped_cold_item_distinct": 2096,
+    "dropped_cold_user_only_interactions": 6408,
+    "dropped_interactions_total": 22749,
+    "dropped_pct": 55.08899382491827,
+    "interactions": 18546,
+    "eval_users": 10586,
+    "eval_users_before_filter": 15222,
+    "items": 7413
+  },
+  "test": {
+    "interactions_before": 41295,
+    "interactions_kept": 9196,
+    "dropped_cold_item_interactions": 26427,
+    "dropped_cold_item_distinct": 3014,
+    "dropped_cold_user_only_interactions": 5672,
+    "dropped_interactions_total": 32099,
+    "dropped_pct": 77.73096016466884,
+    "interactions": 9196,
+    "eval_users": 5933,
+    "eval_users_before_filter": 11534,
+    "items": 4745
+  },
+  "trainval_protocol": {
+    "trainval_rows_before_kcore": 371652,
+    "trainval": {
+      "users": 49342,
+      "items": 24424,
+      "interactions": 370803,
+      "sparsity": 0.9996923126092406
+    },
+    "test_final": {
+      "interactions_before": 41295,
+      "interactions_kept": 17670,
+      "dropped_cold_item_interactions": 17868,
+      "dropped_cold_item_distinct": 1424,
+      "dropped_cold_user_only_interactions": 5757,
+      "dropped_interactions_total": 23625,
+      "dropped_pct": 57.210316018888484,
+      "interactions": 17670,
+      "eval_users": 8933,
+      "eval_users_before_filter": 11534,
+      "items": 6702
+    },
+    "median_trainval_history_length_all_users": 6.0,
+    "median_trainval_history_length_test_final_eval_users": 5.0
+  },
+  "median_train_history_length_all_train_users": 6.0,
+  "median_train_history_length_test_eval_users": 5.0,
+  "median_train_history_length_val_eval_users": 5.0,
+  "seed": 0
+}

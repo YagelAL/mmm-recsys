@@ -1,0 +1,1585 @@
+{
+  "source": "results/mmm_recovery_study.json",
+  "final_run": "target_accept_0.95",
+  "runs": {
+    "target_accept_0.9": {
+      "coverage": {
+        "A": {
+          "quantities": {
+            "adstock_alpha/search": {
+              "all": {
+                "k": 17,
+                "n": 20,
+                "coverage": 0.85
+              },
+              "passing": {
+                "k": 12,
+                "n": 14,
+                "coverage": 0.8571428571428571
+              }
+            },
+            "adstock_alpha/social": {
+              "all": {
+                "k": 19,
+                "n": 20,
+                "coverage": 0.95
+              },
+              "passing": {
+                "k": 13,
+                "n": 14,
+                "coverage": 0.9285714285714286
+              }
+            },
+            "adstock_alpha/display": {
+              "all": {
+                "k": 18,
+                "n": 20,
+                "coverage": 0.9
+              },
+              "passing": {
+                "k": 13,
+                "n": 14,
+                "coverage": 0.9285714285714286
+              }
+            },
+            "adstock_alpha/tv": {
+              "all": {
+                "k": 19,
+                "n": 20,
+                "coverage": 0.95
+              },
+              "passing": {
+                "k": 14,
+                "n": 14,
+                "coverage": 1.0
+              }
+            },
+            "saturation_lam/search": {
+              "all": {
+                "k": 18,
+                "n": 20,
+                "coverage": 0.9
+              },
+              "passing": {
+                "k": 12,
+                "n": 14,
+                "coverage": 0.8571428571428571
+              }
+            },
+            "saturation_lam/social": {
+              "all": {
+                "k": 20,
+                "n": 20,
+                "coverage": 1.0
+              },
+              "passing": {
+                "k": 14,
+                "n": 14,
+                "coverage": 1.0
+              }
+            },
+            "saturation_lam/display": {
+              "all": {
+                "k": 16,
+                "n": 20,
+                "coverage": 0.8
+              },
+              "passing": {
+                "k": 12,
+                "n": 14,
+                "coverage": 0.8571428571428571
+              }
+            },
+            "saturation_lam/tv": {
+              "all": {
+                "k": 20,
+                "n": 20,
+                "coverage": 1.0
+              },
+              "passing": {
+                "k": 14,
+                "n": 14,
+                "coverage": 1.0
+              }
+            },
+            "saturation_beta/search": {
+              "all": {
+                "k": 19,
+                "n": 20,
+                "coverage": 0.95
+              },
+              "passing": {
+                "k": 13,
+                "n": 14,
+                "coverage": 0.9285714285714286
+              }
+            },
+            "saturation_beta/social": {
+              "all": {
+                "k": 20,
+                "n": 20,
+                "coverage": 1.0
+              },
+              "passing": {
+                "k": 14,
+                "n": 14,
+                "coverage": 1.0
+              }
+            },
+            "saturation_beta/display": {
+              "all": {
+                "k": 19,
+                "n": 20,
+                "coverage": 0.95
+              },
+              "passing": {
+                "k": 14,
+                "n": 14,
+                "coverage": 1.0
+              }
+            },
+            "saturation_beta/tv": {
+              "all": {
+                "k": 20,
+                "n": 20,
+                "coverage": 1.0
+              },
+              "passing": {
+                "k": 14,
+                "n": 14,
+                "coverage": 1.0
+              }
+            },
+            "intercept": {
+              "all": {
+                "k": 19,
+                "n": 20,
+                "coverage": 0.95
+              },
+              "passing": {
+                "k": 13,
+                "n": 14,
+                "coverage": 0.9285714285714286
+              }
+            },
+            "gamma_control/price_index": {
+              "all": {
+                "k": 18,
+                "n": 20,
+                "coverage": 0.9
+              },
+              "passing": {
+                "k": 12,
+                "n": 14,
+                "coverage": 0.8571428571428571
+              }
+            },
+            "gamma_control/trend": {
+              "all": {
+                "k": 20,
+                "n": 20,
+                "coverage": 1.0
+              },
+              "passing": {
+                "k": 14,
+                "n": 14,
+                "coverage": 1.0
+              }
+            },
+            "gamma_fourier/sin_1": {
+              "all": {
+                "k": 18,
+                "n": 20,
+                "coverage": 0.9
+              },
+              "passing": {
+                "k": 14,
+                "n": 14,
+                "coverage": 1.0
+              }
+            },
+            "gamma_fourier/sin_2": {
+              "all": {
+                "k": 18,
+                "n": 20,
+                "coverage": 0.9
+              },
+              "passing": {
+                "k": 13,
+                "n": 14,
+                "coverage": 0.9285714285714286
+              }
+            },
+            "gamma_fourier/cos_1": {
+              "all": {
+                "k": 20,
+                "n": 20,
+                "coverage": 1.0
+              },
+              "passing": {
+                "k": 14,
+                "n": 14,
+                "coverage": 1.0
+              }
+            },
+            "gamma_fourier/cos_2": {
+              "all": {
+                "k": 19,
+                "n": 20,
+                "coverage": 0.95
+              },
+              "passing": {
+                "k": 13,
+                "n": 14,
+                "coverage": 0.9285714285714286
+              }
+            },
+            "sigma": {
+              "all": {
+                "k": 17,
+                "n": 20,
+                "coverage": 0.85
+              },
+              "passing": {
+                "k": 12,
+                "n": 14,
+                "coverage": 0.8571428571428571
+              }
+            },
+            "share_of_media/search": {
+              "all": {
+                "k": 18,
+                "n": 20,
+                "coverage": 0.9
+              },
+              "passing": {
+                "k": 13,
+                "n": 14,
+                "coverage": 0.9285714285714286
+              }
+            },
+            "share_of_media/social": {
+              "all": {
+                "k": 20,
+                "n": 20,
+                "coverage": 1.0
+              },
+              "passing": {
+                "k": 14,
+                "n": 14,
+                "coverage": 1.0
+              }
+            },
+            "share_of_media/display": {
+              "all": {
+                "k": 19,
+                "n": 20,
+                "coverage": 0.95
+              },
+              "passing": {
+                "k": 13,
+                "n": 14,
+                "coverage": 0.9285714285714286
+              }
+            },
+            "share_of_media/tv": {
+              "all": {
+                "k": 19,
+                "n": 20,
+                "coverage": 0.95
+              },
+              "passing": {
+                "k": 13,
+                "n": 14,
+                "coverage": 0.9285714285714286
+              }
+            }
+          },
+          "lowest_all": {
+            "quantity": "saturation_lam/display",
+            "k": 16,
+            "n": 20,
+            "coverage": 0.8
+          }
+        },
+        "B": {
+          "quantities": {
+            "adstock_alpha/search": {
+              "all": {
+                "k": 16,
+                "n": 20,
+                "coverage": 0.8
+              },
+              "passing": {
+                "k": 12,
+                "n": 14,
+                "coverage": 0.8571428571428571
+              }
+            },
+            "adstock_alpha/social": {
+              "all": {
+                "k": 19,
+                "n": 20,
+                "coverage": 0.95
+              },
+              "passing": {
+                "k": 13,
+                "n": 14,
+                "coverage": 0.9285714285714286
+              }
+            },
+            "adstock_alpha/display": {
+              "all": {
+                "k": 17,
+                "n": 20,
+                "coverage": 0.85
+              },
+              "passing": {
+                "k": 13,
+                "n": 14,
+                "coverage": 0.9285714285714286
+              }
+            },
+            "adstock_alpha/tv": {
+              "all": {
+                "k": 20,
+                "n": 20,
+                "coverage": 1.0
+              },
+              "passing": {
+                "k": 14,
+                "n": 14,
+                "coverage": 1.0
+              }
+            },
+            "saturation_lam/search": {
+              "all": {
+                "k": 18,
+                "n": 20,
+                "coverage": 0.9
+              },
+              "passing": {
+                "k": 12,
+                "n": 14,
+                "coverage": 0.8571428571428571
+              }
+            },
+            "saturation_lam/social": {
+              "all": {
+                "k": 20,
+                "n": 20,
+                "coverage": 1.0
+              },
+              "passing": {
+                "k": 14,
+                "n": 14,
+                "coverage": 1.0
+              }
+            },
+            "saturation_lam/display": {
+              "all": {
+                "k": 16,
+                "n": 20,
+                "coverage": 0.8
+              },
+              "passing": {
+                "k": 11,
+                "n": 14,
+                "coverage": 0.7857142857142857
+              }
+            },
+            "saturation_lam/tv": {
+              "all": {
+                "k": 20,
+                "n": 20,
+                "coverage": 1.0
+              },
+              "passing": {
+                "k": 14,
+                "n": 14,
+                "coverage": 1.0
+              }
+            },
+            "saturation_beta/search": {
+              "all": {
+                "k": 19,
+                "n": 20,
+                "coverage": 0.95
+              },
+              "passing": {
+                "k": 13,
+                "n": 14,
+                "coverage": 0.9285714285714286
+              }
+            },
+            "saturation_beta/social": {
+              "all": {
+                "k": 20,
+                "n": 20,
+                "coverage": 1.0
+              },
+              "passing": {
+                "k": 14,
+                "n": 14,
+                "coverage": 1.0
+              }
+            },
+            "saturation_beta/display": {
+              "all": {
+                "k": 19,
+                "n": 20,
+                "coverage": 0.95
+              },
+              "passing": {
+                "k": 14,
+                "n": 14,
+                "coverage": 1.0
+              }
+            },
+            "saturation_beta/tv": {
+              "all": {
+                "k": 20,
+                "n": 20,
+                "coverage": 1.0
+              },
+              "passing": {
+                "k": 14,
+                "n": 14,
+                "coverage": 1.0
+              }
+            },
+            "intercept": {
+              "all": {
+                "k": 19,
+                "n": 20,
+                "coverage": 0.95
+              },
+              "passing": {
+                "k": 13,
+                "n": 14,
+                "coverage": 0.9285714285714286
+              }
+            },
+            "gamma_control/price_index": {
+              "all": {
+                "k": 18,
+                "n": 20,
+                "coverage": 0.9
+              },
+              "passing": {
+                "k": 12,
+                "n": 14,
+                "coverage": 0.8571428571428571
+              }
+            },
+            "gamma_control/trend": {
+              "all": {
+                "k": 20,
+                "n": 20,
+                "coverage": 1.0
+              },
+              "passing": {
+                "k": 14,
+                "n": 14,
+                "coverage": 1.0
+              }
+            },
+            "gamma_fourier/sin_1": {
+              "all": {
+                "k": 18,
+                "n": 20,
+                "coverage": 0.9
+              },
+              "passing": {
+                "k": 14,
+                "n": 14,
+                "coverage": 1.0
+              }
+            },
+            "gamma_fourier/sin_2": {
+              "all": {
+                "k": 18,
+                "n": 20,
+                "coverage": 0.9
+              },
+              "passing": {
+                "k": 13,
+                "n": 14,
+                "coverage": 0.9285714285714286
+              }
+            },
+            "gamma_fourier/cos_1": {
+              "all": {
+                "k": 20,
+                "n": 20,
+                "coverage": 1.0
+              },
+              "passing": {
+                "k": 14,
+                "n": 14,
+                "coverage": 1.0
+              }
+            },
+            "gamma_fourier/cos_2": {
+              "all": {
+                "k": 19,
+                "n": 20,
+                "coverage": 0.95
+              },
+              "passing": {
+                "k": 13,
+                "n": 14,
+                "coverage": 0.9285714285714286
+              }
+            },
+            "sigma": {
+              "all": {
+                "k": 17,
+                "n": 20,
+                "coverage": 0.85
+              },
+              "passing": {
+                "k": 12,
+                "n": 14,
+                "coverage": 0.8571428571428571
+              }
+            },
+            "share_of_media/search": {
+              "all": {
+                "k": 18,
+                "n": 20,
+                "coverage": 0.9
+              },
+              "passing": {
+                "k": 12,
+                "n": 14,
+                "coverage": 0.8571428571428571
+              }
+            },
+            "share_of_media/social": {
+              "all": {
+                "k": 20,
+                "n": 20,
+                "coverage": 1.0
+              },
+              "passing": {
+                "k": 14,
+                "n": 14,
+                "coverage": 1.0
+              }
+            },
+            "share_of_media/display": {
+              "all": {
+                "k": 19,
+                "n": 20,
+                "coverage": 0.95
+              },
+              "passing": {
+                "k": 13,
+                "n": 14,
+                "coverage": 0.9285714285714286
+              }
+            },
+            "share_of_media/tv": {
+              "all": {
+                "k": 19,
+                "n": 20,
+                "coverage": 0.95
+              },
+              "passing": {
+                "k": 13,
+                "n": 14,
+                "coverage": 0.9285714285714286
+              }
+            }
+          },
+          "lowest_all": {
+            "quantity": "adstock_alpha/search",
+            "k": 16,
+            "n": 20,
+            "coverage": 0.8
+          }
+        }
+      },
+      "share_bias_bootstrap": {
+        "A": {
+          "search": {
+            "median": 0.008227953843050084,
+            "ci95": [
+              -0.0019435162011481322,
+              0.014541636995108909
+            ],
+            "n_positive": 14,
+            "n": 20,
+            "n_boot": 2000
+          },
+          "social": {
+            "median": -0.00784962183708806,
+            "ci95": [
+              -0.022109955400861164,
+              0.005496127901584012
+            ],
+            "n_positive": 9,
+            "n": 20,
+            "n_boot": 2000
+          },
+          "display": {
+            "median": -0.01069823995654201,
+            "ci95": [
+              -0.03686346426208707,
+              0.006426003137482206
+            ],
+            "n_positive": 8,
+            "n": 20,
+            "n_boot": 2000
+          },
+          "tv": {
+            "median": 0.00233714941190033,
+            "ci95": [
+              -0.0077204104666000195,
+              0.016763693616615657
+            ],
+            "n_positive": 12,
+            "n": 20,
+            "n_boot": 2000
+          }
+        },
+        "B": {
+          "search": {
+            "median": 0.006181406488079438,
+            "ci95": [
+              -0.002818193809091929,
+              0.014259686910731206
+            ],
+            "n_positive": 13,
+            "n": 20,
+            "n_boot": 2000
+          },
+          "social": {
+            "median": -0.008466345961534338,
+            "ci95": [
+              -0.021324157220273088,
+              0.006031867753331539
+            ],
+            "n_positive": 9,
+            "n": 20,
+            "n_boot": 2000
+          },
+          "display": {
+            "median": -0.011983654638954011,
+            "ci95": [
+              -0.03736552522097672,
+              0.007660464714273951
+            ],
+            "n_positive": 8,
+            "n": 20,
+            "n_boot": 2000
+          },
+          "tv": {
+            "median": 0.003164241760666389,
+            "ci95": [
+              -0.00681678069628,
+              0.017581362143454127
+            ],
+            "n_positive": 13,
+            "n": 20,
+            "n_boot": 2000
+          }
+        }
+      },
+      "abs_share_error_B_minus_A_median": {
+        "search": -0.0001398356882759133,
+        "social": 0.00024065226630673453,
+        "display": 7.672062625259379e-05,
+        "tv": 0.0001893088089303524
+      },
+      "failing_seeds": {
+        "A": [
+          "5",
+          "6",
+          "7",
+          "11",
+          "18",
+          "19"
+        ],
+        "B": [
+          "3",
+          "5",
+          "6",
+          "7",
+          "18",
+          "19"
+        ]
+      }
+    },
+    "target_accept_0.95": {
+      "coverage": {
+        "A": {
+          "quantities": {
+            "adstock_alpha/search": {
+              "all": {
+                "k": 17,
+                "n": 20,
+                "coverage": 0.85
+              },
+              "passing": {
+                "k": 14,
+                "n": 16,
+                "coverage": 0.875
+              }
+            },
+            "adstock_alpha/social": {
+              "all": {
+                "k": 19,
+                "n": 20,
+                "coverage": 0.95
+              },
+              "passing": {
+                "k": 15,
+                "n": 16,
+                "coverage": 0.9375
+              }
+            },
+            "adstock_alpha/display": {
+              "all": {
+                "k": 17,
+                "n": 20,
+                "coverage": 0.85
+              },
+              "passing": {
+                "k": 13,
+                "n": 16,
+                "coverage": 0.8125
+              }
+            },
+            "adstock_alpha/tv": {
+              "all": {
+                "k": 20,
+                "n": 20,
+                "coverage": 1.0
+              },
+              "passing": {
+                "k": 16,
+                "n": 16,
+                "coverage": 1.0
+              }
+            },
+            "saturation_lam/search": {
+              "all": {
+                "k": 19,
+                "n": 20,
+                "coverage": 0.95
+              },
+              "passing": {
+                "k": 15,
+                "n": 16,
+                "coverage": 0.9375
+              }
+            },
+            "saturation_lam/social": {
+              "all": {
+                "k": 20,
+                "n": 20,
+                "coverage": 1.0
+              },
+              "passing": {
+                "k": 16,
+                "n": 16,
+                "coverage": 1.0
+              }
+            },
+            "saturation_lam/display": {
+              "all": {
+                "k": 16,
+                "n": 20,
+                "coverage": 0.8
+              },
+              "passing": {
+                "k": 12,
+                "n": 16,
+                "coverage": 0.75
+              }
+            },
+            "saturation_lam/tv": {
+              "all": {
+                "k": 20,
+                "n": 20,
+                "coverage": 1.0
+              },
+              "passing": {
+                "k": 16,
+                "n": 16,
+                "coverage": 1.0
+              }
+            },
+            "saturation_beta/search": {
+              "all": {
+                "k": 20,
+                "n": 20,
+                "coverage": 1.0
+              },
+              "passing": {
+                "k": 16,
+                "n": 16,
+                "coverage": 1.0
+              }
+            },
+            "saturation_beta/social": {
+              "all": {
+                "k": 20,
+                "n": 20,
+                "coverage": 1.0
+              },
+              "passing": {
+                "k": 16,
+                "n": 16,
+                "coverage": 1.0
+              }
+            },
+            "saturation_beta/display": {
+              "all": {
+                "k": 19,
+                "n": 20,
+                "coverage": 0.95
+              },
+              "passing": {
+                "k": 16,
+                "n": 16,
+                "coverage": 1.0
+              }
+            },
+            "saturation_beta/tv": {
+              "all": {
+                "k": 20,
+                "n": 20,
+                "coverage": 1.0
+              },
+              "passing": {
+                "k": 16,
+                "n": 16,
+                "coverage": 1.0
+              }
+            },
+            "intercept": {
+              "all": {
+                "k": 19,
+                "n": 20,
+                "coverage": 0.95
+              },
+              "passing": {
+                "k": 15,
+                "n": 16,
+                "coverage": 0.9375
+              }
+            },
+            "gamma_control/price_index": {
+              "all": {
+                "k": 18,
+                "n": 20,
+                "coverage": 0.9
+              },
+              "passing": {
+                "k": 14,
+                "n": 16,
+                "coverage": 0.875
+              }
+            },
+            "gamma_control/trend": {
+              "all": {
+                "k": 20,
+                "n": 20,
+                "coverage": 1.0
+              },
+              "passing": {
+                "k": 16,
+                "n": 16,
+                "coverage": 1.0
+              }
+            },
+            "gamma_fourier/sin_1": {
+              "all": {
+                "k": 18,
+                "n": 20,
+                "coverage": 0.9
+              },
+              "passing": {
+                "k": 15,
+                "n": 16,
+                "coverage": 0.9375
+              }
+            },
+            "gamma_fourier/sin_2": {
+              "all": {
+                "k": 18,
+                "n": 20,
+                "coverage": 0.9
+              },
+              "passing": {
+                "k": 14,
+                "n": 16,
+                "coverage": 0.875
+              }
+            },
+            "gamma_fourier/cos_1": {
+              "all": {
+                "k": 20,
+                "n": 20,
+                "coverage": 1.0
+              },
+              "passing": {
+                "k": 16,
+                "n": 16,
+                "coverage": 1.0
+              }
+            },
+            "gamma_fourier/cos_2": {
+              "all": {
+                "k": 19,
+                "n": 20,
+                "coverage": 0.95
+              },
+              "passing": {
+                "k": 15,
+                "n": 16,
+                "coverage": 0.9375
+              }
+            },
+            "sigma": {
+              "all": {
+                "k": 17,
+                "n": 20,
+                "coverage": 0.85
+              },
+              "passing": {
+                "k": 13,
+                "n": 16,
+                "coverage": 0.8125
+              }
+            },
+            "share_of_media/search": {
+              "all": {
+                "k": 18,
+                "n": 20,
+                "coverage": 0.9
+              },
+              "passing": {
+                "k": 14,
+                "n": 16,
+                "coverage": 0.875
+              }
+            },
+            "share_of_media/social": {
+              "all": {
+                "k": 20,
+                "n": 20,
+                "coverage": 1.0
+              },
+              "passing": {
+                "k": 16,
+                "n": 16,
+                "coverage": 1.0
+              }
+            },
+            "share_of_media/display": {
+              "all": {
+                "k": 19,
+                "n": 20,
+                "coverage": 0.95
+              },
+              "passing": {
+                "k": 15,
+                "n": 16,
+                "coverage": 0.9375
+              }
+            },
+            "share_of_media/tv": {
+              "all": {
+                "k": 19,
+                "n": 20,
+                "coverage": 0.95
+              },
+              "passing": {
+                "k": 15,
+                "n": 16,
+                "coverage": 0.9375
+              }
+            }
+          },
+          "lowest_all": {
+            "quantity": "saturation_lam/display",
+            "k": 16,
+            "n": 20,
+            "coverage": 0.8
+          }
+        },
+        "B": {
+          "quantities": {
+            "adstock_alpha/search": {
+              "all": {
+                "k": 17,
+                "n": 20,
+                "coverage": 0.85
+              },
+              "passing": {
+                "k": 14,
+                "n": 16,
+                "coverage": 0.875
+              }
+            },
+            "adstock_alpha/social": {
+              "all": {
+                "k": 19,
+                "n": 20,
+                "coverage": 0.95
+              },
+              "passing": {
+                "k": 15,
+                "n": 16,
+                "coverage": 0.9375
+              }
+            },
+            "adstock_alpha/display": {
+              "all": {
+                "k": 17,
+                "n": 20,
+                "coverage": 0.85
+              },
+              "passing": {
+                "k": 14,
+                "n": 16,
+                "coverage": 0.875
+              }
+            },
+            "adstock_alpha/tv": {
+              "all": {
+                "k": 20,
+                "n": 20,
+                "coverage": 1.0
+              },
+              "passing": {
+                "k": 16,
+                "n": 16,
+                "coverage": 1.0
+              }
+            },
+            "saturation_lam/search": {
+              "all": {
+                "k": 19,
+                "n": 20,
+                "coverage": 0.95
+              },
+              "passing": {
+                "k": 15,
+                "n": 16,
+                "coverage": 0.9375
+              }
+            },
+            "saturation_lam/social": {
+              "all": {
+                "k": 20,
+                "n": 20,
+                "coverage": 1.0
+              },
+              "passing": {
+                "k": 16,
+                "n": 16,
+                "coverage": 1.0
+              }
+            },
+            "saturation_lam/display": {
+              "all": {
+                "k": 15,
+                "n": 20,
+                "coverage": 0.75
+              },
+              "passing": {
+                "k": 12,
+                "n": 16,
+                "coverage": 0.75
+              }
+            },
+            "saturation_lam/tv": {
+              "all": {
+                "k": 20,
+                "n": 20,
+                "coverage": 1.0
+              },
+              "passing": {
+                "k": 16,
+                "n": 16,
+                "coverage": 1.0
+              }
+            },
+            "saturation_beta/search": {
+              "all": {
+                "k": 19,
+                "n": 20,
+                "coverage": 0.95
+              },
+              "passing": {
+                "k": 15,
+                "n": 16,
+                "coverage": 0.9375
+              }
+            },
+            "saturation_beta/social": {
+              "all": {
+                "k": 20,
+                "n": 20,
+                "coverage": 1.0
+              },
+              "passing": {
+                "k": 16,
+                "n": 16,
+                "coverage": 1.0
+              }
+            },
+            "saturation_beta/display": {
+              "all": {
+                "k": 19,
+                "n": 20,
+                "coverage": 0.95
+              },
+              "passing": {
+                "k": 16,
+                "n": 16,
+                "coverage": 1.0
+              }
+            },
+            "saturation_beta/tv": {
+              "all": {
+                "k": 20,
+                "n": 20,
+                "coverage": 1.0
+              },
+              "passing": {
+                "k": 16,
+                "n": 16,
+                "coverage": 1.0
+              }
+            },
+            "intercept": {
+              "all": {
+                "k": 18,
+                "n": 20,
+                "coverage": 0.9
+              },
+              "passing": {
+                "k": 14,
+                "n": 16,
+                "coverage": 0.875
+              }
+            },
+            "gamma_control/price_index": {
+              "all": {
+                "k": 18,
+                "n": 20,
+                "coverage": 0.9
+              },
+              "passing": {
+                "k": 14,
+                "n": 16,
+                "coverage": 0.875
+              }
+            },
+            "gamma_control/trend": {
+              "all": {
+                "k": 20,
+                "n": 20,
+                "coverage": 1.0
+              },
+              "passing": {
+                "k": 16,
+                "n": 16,
+                "coverage": 1.0
+              }
+            },
+            "gamma_fourier/sin_1": {
+              "all": {
+                "k": 18,
+                "n": 20,
+                "coverage": 0.9
+              },
+              "passing": {
+                "k": 16,
+                "n": 16,
+                "coverage": 1.0
+              }
+            },
+            "gamma_fourier/sin_2": {
+              "all": {
+                "k": 18,
+                "n": 20,
+                "coverage": 0.9
+              },
+              "passing": {
+                "k": 15,
+                "n": 16,
+                "coverage": 0.9375
+              }
+            },
+            "gamma_fourier/cos_1": {
+              "all": {
+                "k": 20,
+                "n": 20,
+                "coverage": 1.0
+              },
+              "passing": {
+                "k": 16,
+                "n": 16,
+                "coverage": 1.0
+              }
+            },
+            "gamma_fourier/cos_2": {
+              "all": {
+                "k": 19,
+                "n": 20,
+                "coverage": 0.95
+              },
+              "passing": {
+                "k": 15,
+                "n": 16,
+                "coverage": 0.9375
+              }
+            },
+            "sigma": {
+              "all": {
+                "k": 17,
+                "n": 20,
+                "coverage": 0.85
+              },
+              "passing": {
+                "k": 14,
+                "n": 16,
+                "coverage": 0.875
+              }
+            },
+            "share_of_media/search": {
+              "all": {
+                "k": 17,
+                "n": 20,
+                "coverage": 0.85
+              },
+              "passing": {
+                "k": 13,
+                "n": 16,
+                "coverage": 0.8125
+              }
+            },
+            "share_of_media/social": {
+              "all": {
+                "k": 20,
+                "n": 20,
+                "coverage": 1.0
+              },
+              "passing": {
+                "k": 16,
+                "n": 16,
+                "coverage": 1.0
+              }
+            },
+            "share_of_media/display": {
+              "all": {
+                "k": 19,
+                "n": 20,
+                "coverage": 0.95
+              },
+              "passing": {
+                "k": 15,
+                "n": 16,
+                "coverage": 0.9375
+              }
+            },
+            "share_of_media/tv": {
+              "all": {
+                "k": 19,
+                "n": 20,
+                "coverage": 0.95
+              },
+              "passing": {
+                "k": 15,
+                "n": 16,
+                "coverage": 0.9375
+              }
+            }
+          },
+          "lowest_all": {
+            "quantity": "saturation_lam/display",
+            "k": 15,
+            "n": 20,
+            "coverage": 0.75
+          }
+        }
+      },
+      "share_bias_bootstrap": {
+        "A": {
+          "search": {
+            "median": 0.007534214334526029,
+            "ci95": [
+              -0.0019824584488331576,
+              0.014225524091103225
+            ],
+            "n_positive": 14,
+            "n": 20,
+            "n_boot": 2000
+          },
+          "social": {
+            "median": -0.009104901822695806,
+            "ci95": [
+              -0.021075363139939386,
+              0.006318397745758195
+            ],
+            "n_positive": 9,
+            "n": 20,
+            "n_boot": 2000
+          },
+          "display": {
+            "median": -0.011576735189759046,
+            "ci95": [
+              -0.0369933709992185,
+              0.006308667743878921
+            ],
+            "n_positive": 8,
+            "n": 20,
+            "n_boot": 2000
+          },
+          "tv": {
+            "median": 0.0016485744002846109,
+            "ci95": [
+              -0.007575443766985254,
+              0.016593029374147195
+            ],
+            "n_positive": 11,
+            "n": 20,
+            "n_boot": 2000
+          }
+        },
+        "B": {
+          "search": {
+            "median": 0.006494195898724964,
+            "ci95": [
+              -0.0018800543562456362,
+              0.014655386308919022
+            ],
+            "n_positive": 13,
+            "n": 20,
+            "n_boot": 2000
+          },
+          "social": {
+            "median": -0.008574209895686483,
+            "ci95": [
+              -0.020391333820746302,
+              0.00667452984323566
+            ],
+            "n_positive": 9,
+            "n": 20,
+            "n_boot": 2000
+          },
+          "display": {
+            "median": -0.012079536711599753,
+            "ci95": [
+              -0.036872977411277486,
+              0.007236906808259558
+            ],
+            "n_positive": 8,
+            "n": 20,
+            "n_boot": 2000
+          },
+          "tv": {
+            "median": 0.0026526255163748097,
+            "ci95": [
+              -0.0064806884258142156,
+              0.017434560000753482
+            ],
+            "n_positive": 12,
+            "n": 20,
+            "n_boot": 2000
+          }
+        }
+      },
+      "abs_share_error_B_minus_A_median": {
+        "search": -0.00023400797539041562,
+        "social": -9.980444701005592e-05,
+        "display": 0.0003696051820798324,
+        "tv": -9.554449360058004e-06
+      },
+      "failing_seeds": {
+        "A": [
+          "2",
+          "6",
+          "7",
+          "19"
+        ],
+        "B": [
+          "5",
+          "6",
+          "7",
+          "18"
+        ]
+      }
+    }
+  },
+  "noise": {
+    "per_seed": {
+      "1": {
+        "realized_over_planted": 1.0065351924970154,
+        "sigma_inside_hdi_planted": {
+          "A": true,
+          "B": true
+        }
+      },
+      "2": {
+        "realized_over_planted": 0.9956100635441475,
+        "sigma_inside_hdi_planted": {
+          "A": true,
+          "B": true
+        }
+      },
+      "3": {
+        "realized_over_planted": 0.9931942907269098,
+        "sigma_inside_hdi_planted": {
+          "A": true,
+          "B": true
+        }
+      },
+      "4": {
+        "realized_over_planted": 1.143099320765612,
+        "sigma_inside_hdi_planted": {
+          "A": false,
+          "B": false
+        }
+      },
+      "5": {
+        "realized_over_planted": 0.8898937505322599,
+        "sigma_inside_hdi_planted": {
+          "A": false,
+          "B": false
+        }
+      },
+      "6": {
+        "realized_over_planted": 1.0720511449871997,
+        "sigma_inside_hdi_planted": {
+          "A": true,
+          "B": true
+        }
+      },
+      "7": {
+        "realized_over_planted": 1.0410291130084302,
+        "sigma_inside_hdi_planted": {
+          "A": true,
+          "B": true
+        }
+      },
+      "8": {
+        "realized_over_planted": 0.9358250340564611,
+        "sigma_inside_hdi_planted": {
+          "A": true,
+          "B": true
+        }
+      },
+      "9": {
+        "realized_over_planted": 1.053942274812707,
+        "sigma_inside_hdi_planted": {
+          "A": true,
+          "B": true
+        }
+      },
+      "10": {
+        "realized_over_planted": 1.0456686323628352,
+        "sigma_inside_hdi_planted": {
+          "A": true,
+          "B": true
+        }
+      },
+      "11": {
+        "realized_over_planted": 1.0267300095090925,
+        "sigma_inside_hdi_planted": {
+          "A": true,
+          "B": true
+        }
+      },
+      "12": {
+        "realized_over_planted": 1.0755896926099804,
+        "sigma_inside_hdi_planted": {
+          "A": true,
+          "B": true
+        }
+      },
+      "13": {
+        "realized_over_planted": 0.8925350033158683,
+        "sigma_inside_hdi_planted": {
+          "A": true,
+          "B": true
+        }
+      },
+      "14": {
+        "realized_over_planted": 0.86164357265936,
+        "sigma_inside_hdi_planted": {
+          "A": false,
+          "B": false
+        }
+      },
+      "15": {
+        "realized_over_planted": 0.9211791749950428,
+        "sigma_inside_hdi_planted": {
+          "A": true,
+          "B": true
+        }
+      },
+      "16": {
+        "realized_over_planted": 1.0643590897532993,
+        "sigma_inside_hdi_planted": {
+          "A": true,
+          "B": true
+        }
+      },
+      "17": {
+        "realized_over_planted": 1.097527062367738,
+        "sigma_inside_hdi_planted": {
+          "A": true,
+          "B": true
+        }
+      },
+      "18": {
+        "realized_over_planted": 0.9282869919198214,
+        "sigma_inside_hdi_planted": {
+          "A": true,
+          "B": true
+        }
+      },
+      "19": {
+        "realized_over_planted": 1.0124443211790919,
+        "sigma_inside_hdi_planted": {
+          "A": true,
+          "B": true
+        }
+      },
+      "20": {
+        "realized_over_planted": 1.0319924204386481,
+        "sigma_inside_hdi_planted": {
+          "A": true,
+          "B": true
+        }
+      }
+    },
+    "sigma_misses": {
+      "A": [
+        "4",
+        "5",
+        "14"
+      ],
+      "B": [
+        "4",
+        "5",
+        "14"
+      ]
+    },
+    "note": "Per-seed JSON stores only the inside flag against the PLANTED sigma, not the posterior HDI of sigma or the realized-noise flag. Coverage against realized noise is not computable without a refit; only the realized/planted ratio is reported."
+  },
+  "target_scale": {
+    "T_min": 90358.73388760771,
+    "T_max": 108158.49766358532,
+    "relative_range_pm": 0.08966357044621318,
+    "note": "Planted raw-unit parameters are identical across seeds. Scaled truths (beta, intercept, gammas, sigma) are raw/T and vary with T (about +-9%). alpha and lam are identical."
+  }
+}

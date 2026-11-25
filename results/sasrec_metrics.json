@@ -1,0 +1,614 @@
+{
+ "SASRec_final_seed0": {
+  "window": "final",
+  "seed": 0,
+  "hyperparameters": {
+   "hidden": 64,
+   "layers": 2,
+   "heads": 1,
+   "dropout": 0.19089427449315108,
+   "lr": 0.003951443110495815,
+   "weight_decay": 4.476279965514322e-06,
+   "max_len": 50,
+   "batch_size": 256
+  },
+  "epochs": 5,
+  "fit_seconds": 7.81335186958313,
+  "total_seconds": 11.051424741744995,
+  "n_users": 8933,
+  "debug": false,
+  "device": "cuda",
+  "gpu_name": "NVIDIA L40S",
+  "torch": "2.9.1+cu128",
+  "cuda": "12.8",
+  "cublas_workspace_config": ":4096:8",
+  "metrics": {
+   "n_users": 8933,
+   "recall@10": {
+    "mean": 0.026006919016042837,
+    "ci95": [
+     0.023368829262249067,
+     0.028660223586632762
+    ]
+   },
+   "ndcg@10": {
+    "mean": 0.015154924028816652,
+    "ci95": [
+     0.01359043035051559,
+     0.016670227709114162
+    ]
+   },
+   "hitrate@10": {
+    "mean": 0.04970334713981865,
+    "ci95": [
+     0.04544945706929363,
+     0.0540691816858838
+    ]
+   },
+   "coverage@10": {
+    "point": 0.036562397641663934
+   }
+  }
+ },
+ "SASRec_final_seed1": {
+  "window": "final",
+  "seed": 1,
+  "hyperparameters": {
+   "hidden": 64,
+   "layers": 2,
+   "heads": 1,
+   "dropout": 0.19089427449315108,
+   "lr": 0.003951443110495815,
+   "weight_decay": 4.476279965514322e-06,
+   "max_len": 50,
+   "batch_size": 256
+  },
+  "epochs": 5,
+  "fit_seconds": 6.895536422729492,
+  "total_seconds": 7.777132511138916,
+  "n_users": 8933,
+  "debug": false,
+  "device": "cuda",
+  "gpu_name": "NVIDIA L40S",
+  "torch": "2.9.1+cu128",
+  "cuda": "12.8",
+  "cublas_workspace_config": ":4096:8",
+  "metrics": {
+   "n_users": 8933,
+   "recall@10": {
+    "mean": 0.026845735241035406,
+    "ci95": [
+     0.024303604699923417,
+     0.02967870371237191
+    ]
+   },
+   "ndcg@10": {
+    "mean": 0.015613827893196435,
+    "ci95": [
+     0.013903506047014524,
+     0.017180082902826892
+    ]
+   },
+   "hitrate@10": {
+    "mean": 0.05037501399305944,
+    "ci95": [
+     0.046121123922534424,
+     0.05485559162655323
+    ]
+   },
+   "coverage@10": {
+    "point": 0.03807730101539469
+   }
+  }
+ },
+ "SASRec_final_seed2": {
+  "window": "final",
+  "seed": 2,
+  "hyperparameters": {
+   "hidden": 64,
+   "layers": 2,
+   "heads": 1,
+   "dropout": 0.19089427449315108,
+   "lr": 0.003951443110495815,
+   "weight_decay": 4.476279965514322e-06,
+   "max_len": 50,
+   "batch_size": 256
+  },
+  "epochs": 5,
+  "fit_seconds": 6.863702058792114,
+  "total_seconds": 7.718948125839233,
+  "n_users": 8933,
+  "debug": false,
+  "device": "cuda",
+  "gpu_name": "NVIDIA L40S",
+  "torch": "2.9.1+cu128",
+  "cuda": "12.8",
+  "cublas_workspace_config": ":4096:8",
+  "metrics": {
+   "n_users": 8933,
+   "recall@10": {
+    "mean": 0.02797059065743652,
+    "ci95": [
+     0.025084466897681845,
+     0.0307074034035325
+    ]
+   },
+   "ndcg@10": {
+    "mean": 0.01702530756019887,
+    "ci95": [
+     0.01531962470616226,
+     0.018829548865583284
+    ]
+   },
+   "hitrate@10": {
+    "mean": 0.05418112616142393,
+    "ci95": [
+     0.04992443747901041,
+     0.058658905183029214
+    ]
+   },
+   "coverage@10": {
+    "point": 0.03123976416639371
+   }
+  }
+ },
+ "SASRec_final_seed3": {
+  "window": "final",
+  "seed": 3,
+  "hyperparameters": {
+   "hidden": 64,
+   "layers": 2,
+   "heads": 1,
+   "dropout": 0.19089427449315108,
+   "lr": 0.003951443110495815,
+   "weight_decay": 4.476279965514322e-06,
+   "max_len": 50,
+   "batch_size": 256
+  },
+  "epochs": 5,
+  "fit_seconds": 6.869922876358032,
+  "total_seconds": 7.7137298583984375,
+  "n_users": 8933,
+  "debug": false,
+  "device": "cuda",
+  "gpu_name": "NVIDIA L40S",
+  "torch": "2.9.1+cu128",
+  "cuda": "12.8",
+  "cublas_workspace_config": ":4096:8",
+  "metrics": {
+   "n_users": 8933,
+   "recall@10": {
+    "mean": 0.024280953711989815,
+    "ci95": [
+     0.02179435833314071,
+     0.026971392775413692
+    ]
+   },
+   "ndcg@10": {
+    "mean": 0.014266999323436533,
+    "ci95": [
+     0.01275313335361073,
+     0.015791916131010546
+    ]
+   },
+   "hitrate@10": {
+    "mean": 0.046456957349154816,
+    "ci95": [
+     0.042426956229710065,
+     0.050598902944139705
+    ]
+   },
+   "coverage@10": {
+    "point": 0.03586636095643629
+   }
+  }
+ },
+ "SASRec_final_seed4": {
+  "window": "final",
+  "seed": 4,
+  "hyperparameters": {
+   "hidden": 64,
+   "layers": 2,
+   "heads": 1,
+   "dropout": 0.19089427449315108,
+   "lr": 0.003951443110495815,
+   "weight_decay": 4.476279965514322e-06,
+   "max_len": 50,
+   "batch_size": 256
+  },
+  "epochs": 5,
+  "fit_seconds": 6.869131803512573,
+  "total_seconds": 7.7211127281188965,
+  "n_users": 8933,
+  "debug": false,
+  "device": "cuda",
+  "gpu_name": "NVIDIA L40S",
+  "torch": "2.9.1+cu128",
+  "cuda": "12.8",
+  "cublas_workspace_config": ":4096:8",
+  "metrics": {
+   "n_users": 8933,
+   "recall@10": {
+    "mean": 0.02742618769694942,
+    "ci95": [
+     0.02464229018696656,
+     0.030235773636376626
+    ]
+   },
+   "ndcg@10": {
+    "mean": 0.016166799246235375,
+    "ci95": [
+     0.014577417621675807,
+     0.01781215814035686
+    ]
+   },
+   "hitrate@10": {
+    "mean": 0.051158625321840366,
+    "ci95": [
+     0.046904735251315346,
+     0.055524459867905517
+    ]
+   },
+   "coverage@10": {
+    "point": 0.03173108417949558
+   }
+  }
+ },
+ "SASRec_final_seed5": {
+  "window": "final",
+  "seed": 5,
+  "hyperparameters": {
+   "hidden": 64,
+   "layers": 2,
+   "heads": 1,
+   "dropout": 0.19089427449315108,
+   "lr": 0.003951443110495815,
+   "weight_decay": 4.476279965514322e-06,
+   "max_len": 50,
+   "batch_size": 256
+  },
+  "epochs": 5,
+  "fit_seconds": 6.867365837097168,
+  "total_seconds": 7.716264247894287,
+  "n_users": 8933,
+  "debug": false,
+  "device": "cuda",
+  "gpu_name": "NVIDIA L40S",
+  "torch": "2.9.1+cu128",
+  "cuda": "12.8",
+  "cublas_workspace_config": ":4096:8",
+  "metrics": {
+   "n_users": 8933,
+   "recall@10": {
+    "mean": 0.02715567953294682,
+    "ci95": [
+     0.02455305701260414,
+     0.029956943545739904
+    ]
+   },
+   "ndcg@10": {
+    "mean": 0.016266371145384484,
+    "ci95": [
+     0.014650627867463685,
+     0.01792331382917893
+    ]
+   },
+   "hitrate@10": {
+    "mean": 0.050934736370760104,
+    "ci95": [
+     0.04690193663942684,
+     0.055300570916825255
+    ]
+   },
+   "coverage@10": {
+    "point": 0.034392400917130694
+   }
+  }
+ },
+ "SASRec_final_seed6": {
+  "window": "final",
+  "seed": 6,
+  "hyperparameters": {
+   "hidden": 64,
+   "layers": 2,
+   "heads": 1,
+   "dropout": 0.19089427449315108,
+   "lr": 0.003951443110495815,
+   "weight_decay": 4.476279965514322e-06,
+   "max_len": 50,
+   "batch_size": 256
+  },
+  "epochs": 5,
+  "fit_seconds": 7.124314308166504,
+  "total_seconds": 7.99299955368042,
+  "n_users": 8933,
+  "debug": false,
+  "device": "cuda",
+  "gpu_name": "NVIDIA L40S",
+  "torch": "2.9.1+cu128",
+  "cuda": "12.8",
+  "cublas_workspace_config": ":4096:8",
+  "metrics": {
+   "n_users": 8933,
+   "recall@10": {
+    "mean": 0.026566520824055154,
+    "ci95": [
+     0.02377548480277226,
+     0.029718323389482677
+    ]
+   },
+   "ndcg@10": {
+    "mean": 0.01573246058638436,
+    "ci95": [
+     0.014093387081561434,
+     0.01750515835289841
+    ]
+   },
+   "hitrate@10": {
+    "mean": 0.0484719579088772,
+    "ci95": [
+     0.04410612336281205,
+     0.053064480017911114
+    ]
+   },
+   "coverage@10": {
+    "point": 0.033164100884376026
+   }
+  }
+ },
+ "SASRec_final_seed7": {
+  "window": "final",
+  "seed": 7,
+  "hyperparameters": {
+   "hidden": 64,
+   "layers": 2,
+   "heads": 1,
+   "dropout": 0.19089427449315108,
+   "lr": 0.003951443110495815,
+   "weight_decay": 4.476279965514322e-06,
+   "max_len": 50,
+   "batch_size": 256
+  },
+  "epochs": 5,
+  "fit_seconds": 6.964058876037598,
+  "total_seconds": 7.833168983459473,
+  "n_users": 8933,
+  "debug": false,
+  "device": "cuda",
+  "gpu_name": "NVIDIA L40S",
+  "torch": "2.9.1+cu128",
+  "cuda": "12.8",
+  "cublas_workspace_config": ":4096:8",
+  "metrics": {
+   "n_users": 8933,
+   "recall@10": {
+    "mean": 0.02579333019806447,
+    "ci95": [
+     0.02310594028113789,
+     0.02847608570885414
+    ]
+   },
+   "ndcg@10": {
+    "mean": 0.016172966042617226,
+    "ci95": [
+     0.014532483594787465,
+     0.017910017536254576
+    ]
+   },
+   "hitrate@10": {
+    "mean": 0.050598902944139705,
+    "ci95": [
+     0.046456957349154816,
+     0.05496753610209336
+    ]
+   },
+   "coverage@10": {
+    "point": 0.036930887651490336
+   }
+  }
+ },
+ "SASRec_final_seed8": {
+  "window": "final",
+  "seed": 8,
+  "hyperparameters": {
+   "hidden": 64,
+   "layers": 2,
+   "heads": 1,
+   "dropout": 0.19089427449315108,
+   "lr": 0.003951443110495815,
+   "weight_decay": 4.476279965514322e-06,
+   "max_len": 50,
+   "batch_size": 256
+  },
+  "epochs": 5,
+  "fit_seconds": 6.868423700332642,
+  "total_seconds": 7.719256162643433,
+  "n_users": 8933,
+  "debug": false,
+  "device": "cuda",
+  "gpu_name": "NVIDIA L40S",
+  "torch": "2.9.1+cu128",
+  "cuda": "12.8",
+  "cublas_workspace_config": ":4096:8",
+  "metrics": {
+   "n_users": 8933,
+   "recall@10": {
+    "mean": 0.028008149545889736,
+    "ci95": [
+     0.025107565118092402,
+     0.030801366577832782
+    ]
+   },
+   "ndcg@10": {
+    "mean": 0.01695376088865133,
+    "ci95": [
+     0.01519873829932407,
+     0.01873119041565181
+    ]
+   },
+   "hitrate@10": {
+    "mean": 0.05250195902832195,
+    "ci95": [
+     0.04824527034590843,
+     0.05697973804992724
+    ]
+   },
+   "coverage@10": {
+    "point": 0.03254995086799869
+   }
+  }
+ },
+ "SASRec_final_seed9": {
+  "window": "final",
+  "seed": 9,
+  "hyperparameters": {
+   "hidden": 64,
+   "layers": 2,
+   "heads": 1,
+   "dropout": 0.19089427449315108,
+   "lr": 0.003951443110495815,
+   "weight_decay": 4.476279965514322e-06,
+   "max_len": 50,
+   "batch_size": 256
+  },
+  "epochs": 5,
+  "fit_seconds": 6.867340326309204,
+  "total_seconds": 7.726703643798828,
+  "n_users": 8933,
+  "debug": false,
+  "device": "cuda",
+  "gpu_name": "NVIDIA L40S",
+  "torch": "2.9.1+cu128",
+  "cuda": "12.8",
+  "cublas_workspace_config": ":4096:8",
+  "metrics": {
+   "n_users": 8933,
+   "recall@10": {
+    "mean": 0.029133217975659997,
+    "ci95": [
+     0.026541413328563034,
+     0.03199060516127681
+    ]
+   },
+   "ndcg@10": {
+    "mean": 0.017809367306921106,
+    "ci95": [
+     0.016198002712999624,
+     0.01965126775349758
+    ]
+   },
+   "hitrate@10": {
+    "mean": 0.055188626441285124,
+    "ci95": [
+     0.051158625321840366,
+     0.060114183365050936
+    ]
+   },
+   "coverage@10": {
+    "point": 0.034187684245004915
+   }
+  }
+ },
+ "SASRec_secondary_seed0": {
+  "window": "secondary",
+  "seed": 0,
+  "hyperparameters": {
+   "hidden": 64,
+   "layers": 2,
+   "heads": 1,
+   "dropout": 0.19089427449315108,
+   "lr": 0.003951443110495815,
+   "weight_decay": 4.476279965514322e-06,
+   "max_len": 50,
+   "batch_size": 256
+  },
+  "epochs": 5,
+  "fit_seconds": 6.126164197921753,
+  "total_seconds": 7.596107006072998,
+  "n_users": 5933,
+  "debug": false,
+  "device": "cuda",
+  "gpu_name": "NVIDIA L40S",
+  "torch": "2.9.1+cu128",
+  "cuda": "12.8",
+  "cublas_workspace_config": ":4096:8",
+  "metrics": {
+   "n_users": 5933,
+   "recall@10": {
+    "mean": 0.02894160105445934,
+    "ci95": [
+     0.025195504664792846,
+     0.0328819541775615
+    ]
+   },
+   "ndcg@10": {
+    "mean": 0.016686794693525818,
+    "ci95": [
+     0.0144530343167404,
+     0.019116968743253554
+    ]
+   },
+   "hitrate@10": {
+    "mean": 0.04314849148828586,
+    "ci95": [
+     0.03809202764200236,
+     0.04837350412944547
+    ]
+   },
+   "coverage@10": {
+    "point": 0.02978154257690593
+   }
+  }
+ },
+ "SASRec_tune_seed0": {
+  "window": "tune",
+  "seed": 0,
+  "hyperparameters": {
+   "hidden": 64,
+   "layers": 2,
+   "heads": 1,
+   "dropout": 0.19089427449315108,
+   "lr": 0.003951443110495815,
+   "weight_decay": 4.476279965514322e-06,
+   "max_len": 50,
+   "batch_size": 256
+  },
+  "epochs": 5,
+  "fit_seconds": 6.126164197921753,
+  "total_seconds": 7.070616006851196,
+  "n_users": 10586,
+  "debug": false,
+  "device": "cuda",
+  "gpu_name": "NVIDIA L40S",
+  "torch": "2.9.1+cu128",
+  "cuda": "12.8",
+  "cublas_workspace_config": ":4096:8",
+  "metrics": {
+   "n_users": 10586,
+   "recall@10": {
+    "mean": 0.03309537173176804,
+    "ci95": [
+     0.030049708570791585,
+     0.03595105397730661
+    ]
+   },
+   "ndcg@10": {
+    "mean": 0.01999342558651284,
+    "ci95": [
+     0.01821379798164575,
+     0.02179103698763887
+    ]
+   },
+   "hitrate@10": {
+    "mean": 0.05582845267334215,
+    "ci95": [
+     0.05176648403551861,
+     0.06007935008501795
+    ]
+   },
+   "coverage@10": {
+    "point": 0.03339277753009363
+   }
+  }
+ }
+}

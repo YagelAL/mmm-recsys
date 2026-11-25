@@ -1,0 +1,102 @@
+{
+  "source": "Meta Robyn dt_simulated_weekly.csv (github.com/facebookexperimental/Robyn), MIT licence, SIMULATED data",
+  "simulated": true,
+  "n_weeks": 208,
+  "date_first": "2015-11-23",
+  "date_last": "2019-11-11",
+  "revenue": {
+    "mean": 1822142.7724358975,
+    "min": 672250.0,
+    "max": 3827520.0,
+    "sd": 716228.606650896
+  },
+  "spend_total": {
+    "tv_S": 3087487.7733333325,
+    "ooh_S": 8989331.733333332,
+    "print_S": 775555.5111111114,
+    "facebook_S": 446296.8278694579,
+    "search_S": 1230426.6666666667
+  },
+  "spend_share": {
+    "tv_S": 0.21250374004392517,
+    "ooh_S": 0.6187122845725475,
+    "print_S": 0.05337946538484835,
+    "facebook_S": 0.03071744798833915,
+    "search_S": 0.08468706201034007
+  },
+  "share_weeks_zero_spend": {
+    "tv_S": 0.5576923076923077,
+    "ooh_S": 0.5913461538461539,
+    "print_S": 0.5817307692307693,
+    "facebook_S": 0.5144230769230769,
+    "search_S": 0.15384615384615385
+  },
+  "corr_revenue_with": {
+    "tv_S": 0.41986942408233596,
+    "ooh_S": 0.0952792790096372,
+    "print_S": 0.23041537230403586,
+    "facebook_S": 0.3175942967917087,
+    "search_S": 0.4427736442627568,
+    "competitor_sales_B": 0.916454131623901,
+    "newsletter": 0.4060993502828424
+  },
+  "channel_corr_matrix": {
+    "tv_S": {
+      "tv_S": 1.0,
+      "ooh_S": 0.039019085492356456,
+      "print_S": 0.06064246145253089,
+      "facebook_S": 0.1474456726282878,
+      "search_S": 0.1402254767652799
+    },
+    "ooh_S": {
+      "tv_S": 0.039019085492356456,
+      "ooh_S": 1.0,
+      "print_S": 0.12404368914824325,
+      "facebook_S": -0.04952900847619297,
+      "search_S": -0.08536685448462104
+    },
+    "print_S": {
+      "tv_S": 0.06064246145253089,
+      "ooh_S": 0.12404368914824325,
+      "print_S": 1.0,
+      "facebook_S": 0.13076588156468055,
+      "search_S": 0.07643643659232842
+    },
+    "facebook_S": {
+      "tv_S": 0.1474456726282878,
+      "ooh_S": -0.04952900847619297,
+      "print_S": 0.13076588156468055,
+      "facebook_S": 1.0,
+      "search_S": -0.01871934034238483
+    },
+    "search_S": {
+      "tv_S": 0.1402254767652799,
+      "ooh_S": -0.08536685448462104,
+      "print_S": 0.07643643659232842,
+      "facebook_S": -0.01871934034238483,
+      "search_S": 1.0
+    }
+  },
+  "max_abs_channel_corr_offdiag": 0.1474456726282878,
+  "events": {
+    "counts": {
+      "na": 206,
+      "event1": 1,
+      "event2": 1
+    },
+    "dates": {
+      "event1": "2018-05-21",
+      "event2": "2019-04-22"
+    }
+  },
+  "excluded_non_spend_columns": [
+    "facebook_I",
+    "search_clicks_P"
+  ],
+  "newsletter_treatment": "organic control, max-abs scaled (no spend meaning in the data)",
+  "holdout": {
+    "n": 12,
+    "first": "2019-08-26",
+    "last": "2019-11-11"
+  }
+}

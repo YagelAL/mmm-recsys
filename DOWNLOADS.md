@@ -1,0 +1,12 @@
+# DOWNLOADS ledger
+
+Every item downloaded from the web. An independent security check is performed before each download.
+
+| Date | What | Source URL | Version / hash | Security check | Status |
+|---|---|---|---|---|---|
+| 2026-11-24 | Python 3.12.16 + pip 26.2.2 (conda env `.venv`) | Anaconda `defaults` channel | python 3.12.16 | independent security check performed: approved | installed |
+| 2026-11-24 | 12 pinned packages + 81 transitive (93 total, see results/env_freeze.txt) | https://pypi.org/simple (`--only-binary=:all:`, `--uploaded-prior-to 2026-11-03T23:59:59Z`) | requirements.txt; sha256 of pins checked at install | independent security check performed: approved | installed |
+| 2026-11-24 | (unintended) ~8.5 MB partial stream of UCI online+retail+ii.zip during a link check | https://archive.ics.uci.edu/static/public/502/online+retail+ii.zip | n/a | none (link check only) | discarded to /dev/null, nothing on disk |
+| 2026-11-24 | Robyn simulated weekly MMM data (23,287 B, 208 rows) | https://raw.githubusercontent.com/facebookexperimental/Robyn/main/python/src/robyn/tutorials/resources/dt_simulated_weekly.csv | sha256 d541cfa92ca68fbda03ce6c987733e996b3abf44a95f2a32ce6836b9f8258cf1 (git blob 494d4d3f matches GitHub API) | independent security check performed: approved | data/raw/robyn_dt_simulated_weekly.csv |
+| 2026-11-24 | Amazon Reviews 2023 Industrial_and_Scientific 5core rating_only (23,953,588 B, 412,947 rows). Licence: none explicitly stated (Copyright McAuley Lab, research benchmark), used for research | https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/main/benchmark/5core/rating_only/Industrial_and_Scientific.csv | sha256 c0cb90d6c99f5c13a298565f02743588d590e2cfa4568dfb0bd88fec1a523bb6 (matches HF x-linked-etag) | independent security check performed: approved | data/raw/amazon2023_industrial_scientific_5core.csv |
+| 2026-11-25 | pyarrow 25.0.1 cp310 manylinux_2_28 x86_64 wheel (50,066,460 B) into cluster venv (venv_gpu, --system-site-packages on an existing cluster env: Python 3.10.19, torch 2.9.1+cu128, numpy 2.2.6, pandas 2.3.3, scipy 1.15.3, optuna 4.6.0) | https://pypi.org/simple | sha256 a4d6d5e9a3d1879a97c08ded0c797579b7965eafd0f0c26c30b45ccc06db939b (--require-hashes, --no-deps; uploaded 2026-08-10; cluster pip 23.0.1 lacks --uploaded-prior-to, hash pin used instead) | independent security check performed: approved with conditions (glibc 2.34 >= 2.28 verified) | installed on cluster |

@@ -1,0 +1,144 @@
+{
+  "criterion_limits": {
+    "p_neg_max": 0.05,
+    "p_gt2_max": 0.1,
+    "band": [
+      0.03,
+      0.97
+    ]
+  },
+  "draws": 2000,
+  "seed": 123,
+  "data_seed": 0,
+  "pooled_over": "all weeks x all draws",
+  "sets": {
+    "A": {
+      "p_neg": 0.2438076923076923,
+      "p_gt2": 0.5665096153846154,
+      "band_3_97": [
+        -4.709268536776087,
+        10.386074447148413
+      ],
+      "observed_min_ratio": 0.586365883743454,
+      "n_pooled_draws": 312000,
+      "pass_p_neg": false,
+      "pass_p_gt2": false,
+      "pass_band": true,
+      "passes": false
+    },
+    "B": {
+      "p_neg": 0.004538461538461538,
+      "p_gt2": 0.05675320512820513,
+      "band_3_97": [
+        0.30260245493402405,
+        2.1837040723796344
+      ],
+      "observed_min_ratio": 0.586365883743454,
+      "n_pooled_draws": 312000,
+      "pass_p_neg": true,
+      "pass_p_gt2": true,
+      "pass_band": true,
+      "passes": true
+    }
+  },
+  "priors": {
+    "A": {
+      "intercept": [
+        "Normal",
+        {
+          "mu": 0.0,
+          "sigma": 2.0
+        }
+      ],
+      "adstock_alpha": [
+        "Beta",
+        {
+          "alpha": 1.0,
+          "beta": 3.0
+        }
+      ],
+      "saturation_lam": [
+        "Gamma",
+        {
+          "alpha": 3.0,
+          "beta": 1.0
+        }
+      ],
+      "saturation_beta": [
+        "HalfNormal",
+        {
+          "sigma": 2.0
+        }
+      ],
+      "gamma_control": [
+        "Normal",
+        {
+          "mu": 0.0,
+          "sigma": 2.0
+        }
+      ],
+      "gamma_fourier": [
+        "Laplace",
+        {
+          "mu": 0.0,
+          "b": 1.0
+        }
+      ],
+      "y_sigma": [
+        "HalfNormal",
+        {
+          "sigma": 2.0
+        }
+      ]
+    },
+    "B": {
+      "intercept": [
+        "Normal",
+        {
+          "mu": 0.5,
+          "sigma": 0.25
+        }
+      ],
+      "adstock_alpha": [
+        "Beta",
+        {
+          "alpha": 1.0,
+          "beta": 3.0
+        }
+      ],
+      "saturation_lam": [
+        "Gamma",
+        {
+          "alpha": 3.0,
+          "beta": 1.0
+        }
+      ],
+      "saturation_beta": [
+        "HalfNormal",
+        {
+          "sigma": 0.5
+        }
+      ],
+      "gamma_control": [
+        "Normal",
+        {
+          "mu": 0.0,
+          "sigma": 0.25
+        }
+      ],
+      "gamma_fourier": [
+        "Normal",
+        {
+          "mu": 0.0,
+          "sigma": 0.1
+        }
+      ],
+      "y_sigma": [
+        "HalfNormal",
+        {
+          "sigma": 0.1
+        }
+      ]
+    }
+  }
+}
